@@ -586,7 +586,7 @@ const SCR=[
 <div class="loop"><div><i>1</i><b>이 화면</b><span>질문 복사</span></div><em>→</em><div class="ai"><i>2</i><b>내 AI 창</b><span>붙여넣고 대화</span></div><em>→</em><div><i>3</i><b>이 화면</b><span>AI 답 붙여넣기</span></div></div>
 <div class="todo"><b>지금 할 일</b> 평소 쓰는 AI(ChatGPT, Gemini, Claude 등)를 <b>다른 탭이나 창에 열어 두세요.</b> 준비됐으면 아래 [다음]을 누르세요.</div>
 <p class="say">어떤 성취기준으로 할지 아직 못 정했어도 괜찮아요. AI가 주제를 추천해 줘요.</p>
-<p class="small">강사 시범용: <button class="link" id="sample">예시로 모두 채우기</button></p>`},
+`},
 {ph:0,w:'me',t:'과목을 고르세요',
  b:()=>`<div class="pick">${subjects.map(x=>`<button class="opt ${x===S.pick.s?'on':''}" data-pick-s="${esc(x)}">${esc(x)}</button>`).join('')}</div>`,
  ok:()=>!!S.pick.s,need:'과목을 하나 누르세요'},
